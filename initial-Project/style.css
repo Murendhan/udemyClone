@@ -1,0 +1,178 @@
+*{
+    margin: 4px 5px ;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.nav-bar{
+    /* background-color: aqua; */
+    display: flex;
+    align-items: center;
+    
+}
+
+.logo{
+    object-fit: contain;
+    width: 100px;
+    height: 35px;
+} 
+.nav-link{
+    text-decoration: none;
+    color: gray;
+    padding: 10px;
+    border-radius: 5px;
+    font-weight: lighter;
+    font-size: 14px;
+}
+.nav-link:hover{
+    color: rgb(99, 44, 201) ;
+    background-color: rgb(239, 230, 250) ;
+}
+.search{
+    height: 45px;
+    width: 44%;
+    padding-left: 10px;
+    padding-right: 10px;
+    border: 1px solid gray;
+    border-radius: 30px;
+    margin: 5px 5px;
+}
+.search:focus{
+    border: 1px solid rgb(159, 60, 235);
+    outline: none;
+}
+.profile{
+    width: 30px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+}
+hr{
+    background-color: rgb(201, 199, 199);
+    height: 1px;
+    border: 0;
+    margin-top: 10px;
+}
+.career-nav{
+    display: flex;
+    justify-content: center;
+    border-bottom: 0.5px solid rgb(203, 203, 203);
+    box-shadow: 0 5px 4px -2px rgba(180, 179, 179, 0.3);
+}
+.career-nav-link{
+    text-decoration: none;
+    color: gray;
+    margin: 15px 10px;
+    font-size: 14px;
+}
+.career-nav-link:hover{
+    color: rgb(99, 44, 201) ;
+}
+.welcome-screen{
+    height: 100px;
+    /* background-color: antiquewhite; */
+    display: flex;
+    align-items: center;
+    padding-left: 8px;
+}
+.profile-picture{
+    width: 65px;
+    height: 65px;
+    background-color: black;
+    color: white;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.welcome-message{
+    display: grid;
+}
+.welcome-message > h2 p{
+    font-weight: 100;
+    color: rgb(47, 47, 47);
+}
+.welcome-message > p > a{
+    border-radius: 5px;
+    padding: 5px;
+    color: rgb(99, 44, 201);
+}
+.welcome-message > p > a:hover{
+    background-color: rgb(239, 230, 250);
+}
+.hero{
+    height: 400px;
+    width: 98%;
+    display: flex;
+    position: relative;
+}
+.hero-banner{
+    height: 100%;
+    width: 100%;
+    background: no-repeat url(./assets/udemy-hero-banner.jpg);
+    background-size: cover;
+    /* background-color: antiquewhite; */
+}
+.hero-message{
+    width: 450px;
+    height: 200px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 20%;
+    left: 7%;
+    display: flex;
+    justify-content: center;
+    align-items:flex-start;
+    flex-direction: column;
+    box-shadow: 5px 5px 4px -2px rgba(180, 179, 179, 0.3);
+    border-radius: 6px;
+    padding: 5px 18px;
+    gap: 8px;
+}
+.hero-button{
+    padding: 15px;
+    color: white;
+    background-color: rgb(109, 42, 209);
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+}
+.hero-message > p{
+    color: gray;
+}
+.hero-message > p > a {
+    color: rgb(99, 44, 201);
+}
+@media only screen and (max-width : 1000px){
+    *{
+        margin: 0;
+    }
+    .nav-bar{
+        flex-direction: column;
+        align-items: start;
+    }
+    .search{
+        width: auto;
+    }
+    .career-nav{
+        flex-direction: column;
+    }
+    .nav-line{
+        width: auto;
+    }
+    .hero{
+        flex-direction: column;
+    }
+    .hero-message{
+        position: static;
+        top: 0;
+        left: 0;
+        width: 100%;
+    }
+    .hero-banner{
+        background-size: contain;
+    }
+}
